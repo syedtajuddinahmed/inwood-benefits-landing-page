@@ -1,0 +1,321 @@
+/* ========================================
+        Common CSS Start
+======================================== */
+
+:root {
+  --primary-color: #07484a;
+  --heading-color: #07484a;
+  --banner-color: #e0eff6;
+  --text-color: #e0eff6;
+  --white-color: #ffffff;
+  --benefit-bg: #e1f1f8;
+  --footer-bg: #f3f6f5;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  color: var(--text-color);
+  background-color: var(--white-color);
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+.container {
+  width: 100%;
+  max-width: 1920px;
+  margin: 0 auto;
+  padding: 0 159px;
+}
+
+/* ========================================
+        Header CSS Start
+======================================== */
+.header {
+  width: 100%;
+  height: 88px;
+  background-color: var(--white-color);
+}
+
+.navbar {
+  width: 100%;
+  height: 88px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  width: 144px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+}
+
+.logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: left center;
+}
+
+.nav-menu {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+.nav-menu li a {
+  position: relative;
+  font-family: "Inter", sans-serif;
+  font-size: 20px;
+  font-weight: 500;
+  color: var(--text-color);
+  transition: color 0.3s ease;
+}
+
+.nav-menu li a:hover,
+.nav-menu li a.active {
+  color: var(--primary-color);
+}
+
+.nav-menu li a.active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 100%;
+  height: 2px;
+  background-color: var(--primary-color);
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+}
+
+.nav-actions a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.nav-icon {
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.nav-icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.menu-toggle {
+  display: none;
+  width: 35px;
+  height: 30px;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.menu-toggle span {
+  display: block;
+  width: 26px;
+  height: 2px;
+  margin: 5px auto;
+  background-color: var(--primary-color);
+}
+
+/* ========================================
+        Benefits Section CSS Start
+======================================== */
+
+.benefits {
+  width: 100%;
+  min-height: 695px;
+  padding: 110px 0 80px;
+  background-color: var(--benefit-bg);
+}
+
+.section-title {
+  font-family: "DM Serif Display", serif;
+  font-size: 48px;
+  font-weight: 400;
+  line-height: 1.2;
+  text-align: center;
+  color: var(--heading-color);
+}
+
+.benefits-wrapper {
+  width: 100%;
+  max-width: 1150px;
+  margin: 100px auto 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: 70px;
+}
+
+.benefit-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.benefit-icon {
+  width: 90px;
+  height: 90px;
+  margin-bottom: 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.benefit-icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.benefit-card h2 {
+  font-family: "DM Serif Display", serif;
+  font-size: 25px;
+  font-weight: 400;
+  line-height: 1.3;
+  color: var(--heading-color);
+  margin-bottom: 25px;
+}
+
+.benefit-card p {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.55;
+  color: var(--text-color);
+}
+
+/* ========================================
+        Footer CSS Start
+======================================== */
+
+.footer {
+  width: 100%;
+  min-height: 462px;
+  padding: 85px 0 30px;
+  background-color: var(--footer-bg);
+}
+
+.footer-wrapper {
+  display: grid;
+  grid-template-columns: 1.7fr repeat(4, 1fr);
+  column-gap: 45px;
+  align-items: start;
+}
+
+.footer-logo {
+  width: 125px;
+  height: 35px;
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.footer-logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: left center;
+}
+
+.social-links {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  margin-bottom: 22px;
+}
+
+.social-links a {
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.social-links img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.brand-address h3,
+.footer-column h3 {
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--heading-color);
+  margin-bottom: 14px;
+}
+
+.brand-address p {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.8;
+  color: var(--text-color);
+}
+
+.copyright {
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--text-color);
+  margin-top: 65px;
+  white-space: nowrap;
+}
+
+.footer-column h3 {
+  margin-bottom: 25px;
+}
+
+.footer-column ul {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.footer-column ul li a {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.4;
+  color: var(--text-color);
+  transition: color 0.3s ease;
+}
+
+.footer-column ul li a:hover {
+  color: var(--primary-color);
+}
